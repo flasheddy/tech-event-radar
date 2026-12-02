@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tech-event-radar",
+  "title": "tech-event-radar",
+  "description": "Output of the tech-event-radar pipeline (data/events.json). One file per run.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["generated_at", "events"],
+  "properties": {
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Time of the run, ISO 8601 with offset, e.g. 2026-11-23T05:00:00-08:00"
+    },
+    "events": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/event" }
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "source",
+        "source_id",
+        "source_url",
+        "title",
+        "description",
+        "category",
+        "start",
+        "end",
+        "all_day",
+        "venue_name",
+        "address",
+        "ticket_url",
+        "language",
+        "image_url",
+        "topics",
+        "format",
+        "is_online",
+        "last_seen_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^developers_events:.+$",
+          "description": "<source>:<source_id>, stable across runs"
+        },
+        "source": {
+          "type": "string",
+          "enum": ["developers_events"]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ID or URL slug from the source"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "description": {
+          "type": ["string", "null"],
+          "maxLength": 500,
+          "description": "Plain text, no HTML"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["technology"]
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2})$",
+          "description": "ISO 8601 with offset, America/Los_Angeles, e.g. 2026-11-24T19:00:00-08:00"
+        },
+        "end": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2})$"
+        },
+        "all_day": { "type": "boolean" },
+        "venue_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Venue name, or 'Online' for online-only events"
+        },
+        "address": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Street, ZIP, city, or 'Online' for online-only events"
+        },
+        "ticket_url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "language": { "type": ["string", "null"], "enum": ["en", null] },
+        "image_url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "topics": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["ai-agents", "data-engineering", "backend-systems"]
+          },
+          "description": "Matched topic buckets in canonical order"
+        },
+        "format": {
+          "type": "string",
+          "enum": ["in_person", "hybrid", "online"],
+          "description": "Online-only events use online; hybrid events have a physical venue"
+        },
+        "is_online": {
+          "type": "boolean",
+          "description": "True for hybrid and online-only events"
+        },
+        "last_seen_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Time of the run that last saw this event"
+        }
+      }
+    }
+  }
+}
