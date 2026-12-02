@@ -1,0 +1,43 @@
+[
+  {
+    "name": "LLM Agent Operations Summit",
+    "url": "https://ai-summit.example.org/llm-agent-operations",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "city": "San Francisco",
+    "country": "USA",
+    "online": false,
+    "description": "Agentic systems, tool calling, and production LLM workflows.",
+    "cfpUrl": "https://ai-summit.example.org/cfp"
+  },
+  {
+    "name": "Pipeline Summit 2026",
+    "url": "https://pipeline-summit.example.org/2026",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-10",
+    "city": "Online",
+    "country": "Online",
+    "online": true,
+    "tags": ["data engineering", "kafka"]
+  },
+  {
+    "name": "Kubernetes Backend Summit",
+    "url": "https://backend-summit.example.org/2026",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "city": "San Jose",
+    "country": "USA",
+    "online": false,
+    "description": "Kubernetes, platform engineering, and distributed systems."
+  },
+  {
+    "name": "Product Design Meetup",
+    "url": "https://design.example.org/product-meetup",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-07",
+    "city": "San Francisco",
+    "country": "USA",
+    "online": false,
+    "description": "Hands-on product design workshop."
+  }
+]
