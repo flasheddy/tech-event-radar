@@ -1,0 +1,45 @@
+name: Scheduled Tech Event Radar
+
+on:
+  schedule:
+    # Weekly on Monday at 05:00 America/Los_Angeles (13:00 UTC standard time)
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate-events:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.0
+        with:
+          enable-cache: true
+          python-version: "3.13"
+
+      - name: Install pinned dependencies
+        run: uv sync --frozen
+
+      - name: Run keyless tech-event-radar pipeline
+        run: uv run --frozen --no-sync tech-event-radar
+
+      - name: Validate events output against JSON schema
+        run: uv run --frozen --no-sync tech-event-radar validate
+
+      - name: Commit and push updated events.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/events.json
+          if git diff --staged --quiet; then
+            echo "No changes to events.json"
+          else
+            git commit -m "chore(data): automated weekly event refresh [skip ci]"
+            git push
+          fi
