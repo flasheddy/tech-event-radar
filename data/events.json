@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T18:44:19-08:00",
+  "generated_at": "2026-12-15T02:30:10-08:00",
   "events": [
     {
-      "id": "developers_events:url-a8f48d73d2e7cbce",
+      "id": "developers_events:url-39a0468640f76044",
       "source": "developers_events",
-      "source_id": "url-a8f48d73d2e7cbce",
-      "source_url": "https://ai-ape.nl/",
-      "title": "APE 2026",
-      "description": "conference artificial-intelligence software-engineering dutch",
+      "source_id": "url-39a0468640f76044",
+      "source_url": "https://newyork.qcon.ai/?utm_source=eventlisting&utm_medium=referral&utm_campaign=medialisting_qainy26",
+      "title": "QCon AI New York 2026",
+      "description": "english ai machine-learning architecture",
       "category": "technology",
-      "start": "2026-12-07T00:00:00-08:00",
-      "end": "2026-12-11T23:59:59-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
+      "end": "2026-12-16T23:59:59-08:00",
       "all_day": true,
-      "venue_name": "Apenheul",
-      "address": "Apenheul, Netherlands",
+      "venue_name": "Jersey City, NJ",
+      "address": "Jersey City, NJ, USA",
       "ticket_url": null,
       "language": "en",
       "image_url": null,
@@ -22,44 +22,21 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
-      "id": "developers_events:url-45db0b3edcf8ed32",
+      "id": "developers_events:url-a26e58d43b14f90f",
       "source": "developers_events",
-      "source_id": "url-45db0b3edcf8ed32",
-      "source_url": "https://www.securitysummits.com/event/cyber-ai-automation-summit/",
-      "title": "Cyber AI & Automation Summit 2026",
-      "description": "english security ai",
+      "source_id": "url-a26e58d43b14f90f",
+      "source_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-an-najah-national-university-nablus-state-of-palestine-presents-devfest-2026-bridging-ai-amp-opportunities/",
+      "title": "DevFest Nablus 2026",
+      "description": "english google ai developer",
       "category": "technology",
-      "start": "2026-12-08T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "all_day": true,
-      "venue_name": "Online",
-      "address": "Online",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "online",
-      "is_online": true,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-6aa90c8e95092f79",
-      "source": "developers_events",
-      "source_id": "url-6aa90c8e95092f79",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-aix-en-provence-presents-gdg-aix-devfest-2026-une-nouvelle-edition-provencale/",
-      "title": "GDG Aix DevFest 2026",
-      "description": "french android ai cloud",
-      "category": "technology",
-      "start": "2026-12-08T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Aix-en-Provence",
-      "address": "Aix-en-Provence, France",
+      "venue_name": "Nablus",
+      "address": "Nablus, Palestine",
       "ticket_url": null,
       "language": "en",
       "image_url": null,
@@ -68,21 +45,21 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
-      "id": "developers_events:url-0b55604e04dd6a87",
+      "id": "developers_events:url-a99dcaafcf2d749a",
       "source": "developers_events",
-      "source_id": "url-0b55604e04dd6a87",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-kirklareli-presents-devfest-kirklareli26-1/",
-      "title": "DevFest Kırklareli'26",
-      "description": "turkish android ai cloud",
+      "source_id": "url-a99dcaafcf2d749a",
+      "source_url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-qina-cloud-tech-amp-ai-kickoff-gdg-cloud-egypt/",
+      "title": "DevFest Qina",
+      "description": "english cloud ai google community",
       "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "all_day": true,
-      "venue_name": "Kırklareli Merkez",
-      "address": "Kırklareli Merkez, Turkey",
+      "venue_name": "Qena",
+      "address": "Qena, Egypt",
       "ticket_url": null,
       "language": "en",
       "image_url": null,
@@ -91,628 +68,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-688de5f5ac058e39",
-      "source": "developers_events",
-      "source_id": "url-688de5f5ac058e39",
-      "source_url": "https://ainativesummit.com",
-      "title": "Great International AI Native Summit (GAINS)",
-      "description": "ai innovation english",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": "2026-12-10T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "Bangalore",
-      "address": "Bangalore, India",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-7011e8780424b601",
-      "source": "developers_events",
-      "source_id": "url-7011e8780424b601",
-      "source_url": "https://globalai.community/chapters/helsinki",
-      "title": "Global AI Community Helsinki 2026",
-      "description": "english ai ai community",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Helsinki",
-      "address": "Helsinki, Finland",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-7a4ec6d961790510",
-      "source": "developers_events",
-      "source_id": "url-7a4ec6d961790510",
-      "source_url": "https://www.devopsrex.fr/",
-      "title": "DevOps REX 2026",
-      "description": "french devops operations",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": "2026-12-10T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "Paris",
-      "address": "Paris, France",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-9bffc00d500e32b1",
-      "source": "developers_events",
-      "source_id": "url-9bffc00d500e32b1",
-      "source_url": "https://newyork.theaisummit.com/",
-      "title": "The AI Summit New York 2026",
-      "description": "english",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": "2026-12-10T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "New York, NY",
-      "address": "New York, NY, USA",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-cc199ddfb3fdc7da",
-      "source": "developers_events",
-      "source_id": "url-cc199ddfb3fdc7da",
-      "source_url": "https://app.advocu.com/events/6ad7c38e0caef04a0889573a",
-      "title": "DevFest 2026 with GDG 3City",
-      "description": "polish android cloud ai developer conference",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Gdańsk",
-      "address": "Gdańsk, Poland",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-e8d049561eba6288",
-      "source": "developers_events",
-      "source_id": "url-e8d049561eba6288",
-      "source_url": "https://aiinfra.live/",
-      "title": "AI Infra Summit 6",
-      "description": "english ai infrastructure",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "San Francisco, CA",
-      "address": "San Francisco, CA, USA",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-ef8deda7ec764f1a",
-      "source": "developers_events",
-      "source_id": "url-ef8deda7ec764f1a",
-      "source_url": "https://kcd.cloud-native-romandy.ch/",
-      "title": "KCD Suisse Romande 2026",
-      "description": "cloud kubernetes french",
-      "category": "technology",
-      "start": "2026-12-09T00:00:00-08:00",
-      "end": "2026-12-10T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "Geneva",
-      "address": "Geneva, Switzerland",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-a16941905cc9082e",
-      "source": "developers_events",
-      "source_id": "url-a16941905cc9082e",
-      "source_url": "https://cloudnative-provence.fr/",
-      "title": "KCD Provence",
-      "description": "cloud-native kubernetes devops open-source inclusion french",
-      "category": "technology",
-      "start": "2026-12-10T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Aix-en-Provence",
-      "address": "Aix-en-Provence, France",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-bef29f0742e2ee8e",
-      "source": "developers_events",
-      "source_id": "url-bef29f0742e2ee8e",
-      "source_url": "https://events.linuxfoundation.org/pytorch-day-japan/",
-      "title": "PyTorch Day Japan",
-      "description": "python ai deep-learning english",
-      "category": "technology",
-      "start": "2026-12-10T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Tokyo",
-      "address": "Tokyo, Japan",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-ca9b2f42f69fe130",
-      "source": "developers_events",
-      "source_id": "url-ca9b2f42f69fe130",
-      "source_url": "https://dotNetConf2026.eventbrite.com",
-      "title": ".NET Conf 2026",
-      "description": "english dotnet programming",
-      "category": "technology",
-      "start": "2026-12-10T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Sofia",
-      "address": "Sofia, Bulgaria",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-17bff79cc68ba5c6",
-      "source": "developers_events",
-      "source_id": "url-17bff79cc68ba5c6",
-      "source_url": "https://christmaspowerdataplatform.com/",
-      "title": "Christmas Power Data Platform 2026",
-      "description": "english cloud database platform",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": "2026-12-12T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "Online",
-      "address": "Online",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "data-engineering"
-      ],
-      "format": "online",
-      "is_online": true,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-2565c5425aaf304e",
-      "source": "developers_events",
-      "source_id": "url-2565c5425aaf304e",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-machala-presents-devfest-machala-2026/",
-      "title": "DevFest Machala 2026",
-      "description": "spanish android cloud ai developer conference",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Machala",
-      "address": "Machala, Ecuador",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-5df413ec3cf50c51",
-      "source": "developers_events",
-      "source_id": "url-5df413ec3cf50c51",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-arapiraca-presents-google-devfest-agreste26-build-secure-and-scale-in-the-agentic-era/",
-      "title": "DevFest Agreste'26",
-      "description": "cloud ai developer portuguese",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": "2026-12-12T23:59:59-08:00",
-      "all_day": true,
-      "venue_name": "Arapiraca",
-      "address": "Arapiraca, Brazil",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-7e7fc0e4c2efa611",
-      "source": "developers_events",
-      "source_id": "url-7e7fc0e4c2efa611",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/",
-      "title": "GDG DevFest Toronto 2026",
-      "description": "english android cloud ai developer conference",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Toronto",
-      "address": "Toronto, Canada",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-abe3b305203238e1",
-      "source": "developers_events",
-      "source_id": "url-abe3b305203238e1",
-      "source_url": "https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/",
-      "title": "KCD Florida",
-      "description": "kubernetes cloud-native open-source english",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Miami, FL",
-      "address": "Miami, FL, USA",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-e6ca4acf1c3d4f35",
-      "source": "developers_events",
-      "source_id": "url-e6ca4acf1c3d4f35",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-adana-presents-devfest-adana-2026/",
-      "title": "DevFest Adana 2026",
-      "description": "turkish google developers ai",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Sarıçam",
-      "address": "Sarıçam, Turkey",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-fa6c7a1692286d51",
-      "source": "developers_events",
-      "source_id": "url-fa6c7a1692286d51",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-santander-presents-devfest-santander-2026-vuelve-el-sobaofest-ii/",
-      "title": "🚀 DevFest Santander 2026",
-      "description": "spanish android ai cloud",
-      "category": "technology",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Santander",
-      "address": "Santander, Spain",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-0910c4673b1c8a1e",
-      "source": "developers_events",
-      "source_id": "url-0910c4673b1c8a1e",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-edirne-presents-devfest-edirne/",
-      "title": "DevFest Edirne",
-      "description": "turkish android cloud ai developer conference",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Edirne Merkez",
-      "address": "Edirne Merkez, Turkey",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-28e836b0f30d9793",
-      "source": "developers_events",
-      "source_id": "url-28e836b0f30d9793",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-aswan-presents-devfest-aswan26/",
-      "title": "DevFest Aswan'26",
-      "description": "english android ai cloud",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Aswan",
-      "address": "Aswan, Egypt",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-45b0e26129d71375",
-      "source": "developers_events",
-      "source_id": "url-45b0e26129d71375",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-aktobe-presents-devfest-aktobe-2026-build-connect-inspire/",
-      "title": "DevFest Aktobe 2026",
-      "description": "english android ai cloud",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Актобе",
-      "address": "Актобе, Kazakhstan",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-4d909ad81849b580",
-      "source": "developers_events",
-      "source_id": "url-4d909ad81849b580",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-libreville-presents-devfest-libreville-2026-creer-securiser-faire-evoluer-les-developpeurs-et-les-createurs-a-lere-agentique/",
-      "title": "DevFest Libreville 2026",
-      "description": "french android cloud ai security developer",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Libreville",
-      "address": "Libreville, Gabon",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-7f8c773be0d7b206",
-      "source": "developers_events",
-      "source_id": "url-7f8c773be0d7b206",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-athens-presents-devfest-athens-2026-1/",
-      "title": "DevFest Athens 2026",
-      "description": "greek android ai cloud",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Moschato",
-      "address": "Moschato, Greece",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-958548b4fe9c1a55",
-      "source": "developers_events",
-      "source_id": "url-958548b4fe9c1a55",
-      "source_url": "https://www.lfopensource.cn/pytorch-day-china/",
-      "title": "PyTorch Day China",
-      "description": "chinese pytorch python machine-learning deep-learning open-source",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Beijing",
-      "address": "Beijing, China",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-c72cb73921a2781b",
-      "source": "developers_events",
-      "source_id": "url-c72cb73921a2781b",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-ahlen-2026-the-ai-agentic-era/",
-      "title": "DevFest Ahlen 2026",
-      "description": "german android ai developer ai",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Ahlen",
-      "address": "Ahlen, Germany",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-e605d7592c4dd287",
-      "source": "developers_events",
-      "source_id": "url-e605d7592c4dd287",
-      "source_url": "https://gdg.community.dev/events/details/google-gdg-aden-presents-devfest-26-ai-for-all/",
-      "title": "DevFest Al Mansura 26",
-      "description": "arabic android ai inclusion",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Al Mansura",
-      "address": "Al Mansura, Yemen",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "ai-agents"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-fba4e4be0489a6ae",
-      "source": "developers_events",
-      "source_id": "url-fba4e4be0489a6ae",
-      "source_url": "https://devopsdays.org/events/2026-recife",
-      "title": "DevOpsDays Recife 2026",
-      "description": "portuguese devops operations",
-      "category": "technology",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Recife",
-      "address": "Recife, Brazil",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
-    },
-    {
-      "id": "developers_events:url-4e4e54f055dac406",
-      "source": "developers_events",
-      "source_id": "url-4e4e54f055dac406",
-      "source_url": "https://devfest.gdgpune.in/",
-      "title": "Devfest Pune 2026",
-      "description": "hindi cloud devops community",
-      "category": "technology",
-      "start": "2026-12-13T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "venue_name": "Pune",
-      "address": "Pune, India",
-      "ticket_url": null,
-      "language": "en",
-      "image_url": null,
-      "topics": [
-        "backend-systems"
-      ],
-      "format": "in_person",
-      "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-ece96e3897691e56",
@@ -735,7 +91,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-14c2bee7e17c6435",
@@ -758,7 +114,7 @@
       ],
       "format": "online",
       "is_online": true,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-9a382f865dc80ab5",
@@ -781,7 +137,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-ee6b53661d2cace4",
@@ -804,7 +160,30 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
+    },
+    {
+      "id": "developers_events:url-0bf215cfa1506ba2",
+      "source": "developers_events",
+      "source_id": "url-0bf215cfa1506ba2",
+      "source_url": "https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/",
+      "title": "GDG DevFest Messina 2026 Special Edition",
+      "description": "italian google ai developer",
+      "category": "technology",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": "2026-12-25T23:59:59-08:00",
+      "all_day": true,
+      "venue_name": "Messina",
+      "address": "Messina, Italy",
+      "ticket_url": null,
+      "language": "en",
+      "image_url": null,
+      "topics": [
+        "ai-agents"
+      ],
+      "format": "in_person",
+      "is_online": false,
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-54476cff60edfa64",
@@ -827,7 +206,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-b6192bd45b66598a",
@@ -850,7 +229,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-0e79e5c0662ea66b",
@@ -873,7 +252,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-370f3a6f86395bf5",
@@ -896,7 +275,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-b278f0f7eb700f71",
@@ -919,7 +298,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-c2090319dde9a376",
@@ -942,7 +321,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-d6cbaaf23a57a4f6",
@@ -965,7 +344,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-fc26f97af6c9c257",
@@ -988,7 +367,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-5f408dd5b90b8fdc",
@@ -1011,7 +390,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-9cd43964412ff80b",
@@ -1034,7 +413,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-ad7a8d40f078bece",
@@ -1057,7 +436,7 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-6e6223d314dd0a21",
@@ -1080,7 +459,7 @@
       ],
       "format": "online",
       "is_online": true,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     },
     {
       "id": "developers_events:url-91a1b398fa1374d3",
@@ -1103,7 +482,53 @@
       ],
       "format": "in_person",
       "is_online": false,
-      "last_seen_at": "2026-12-07T18:44:19-08:00"
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
+    },
+    {
+      "id": "developers_events:url-bbf2b55b7ad39710",
+      "source": "developers_events",
+      "source_id": "url-bbf2b55b7ad39710",
+      "source_url": "https://aiconf.asia",
+      "title": "AI Conf Asia",
+      "description": "english ai artificial-intelligence asia",
+      "category": "technology",
+      "start": "2027-01-09T00:00:00-08:00",
+      "end": "2027-01-10T23:59:59-08:00",
+      "all_day": true,
+      "venue_name": "Kathmandu",
+      "address": "Kathmandu, Nepal",
+      "ticket_url": null,
+      "language": "en",
+      "image_url": null,
+      "topics": [
+        "ai-agents"
+      ],
+      "format": "in_person",
+      "is_online": false,
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
+    },
+    {
+      "id": "developers_events:url-6f08c3c66f8dae9d",
+      "source": "developers_events",
+      "source_id": "url-6f08c3c66f8dae9d",
+      "source_url": "https://snowcamp.io/",
+      "title": "SnowCamp 2027",
+      "description": "french tech-conference software-engineering developers artificial-intelligence",
+      "category": "technology",
+      "start": "2027-01-14T00:00:00-08:00",
+      "end": "2027-01-16T23:59:59-08:00",
+      "all_day": true,
+      "venue_name": "Grenoble",
+      "address": "Grenoble, France",
+      "ticket_url": null,
+      "language": "en",
+      "image_url": null,
+      "topics": [
+        "ai-agents"
+      ],
+      "format": "in_person",
+      "is_online": false,
+      "last_seen_at": "2026-12-15T02:30:10-08:00"
     }
   ]
 }
